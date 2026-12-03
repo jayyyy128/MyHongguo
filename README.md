@@ -100,6 +100,10 @@ go run .\cmd\hgprobe -ch 真人剧 -n 0 -ep 0
     └── media/              # CENC 解密、本地流式代理与媒体容器封装适配
 ```
 
+## 致谢
+
+本项目基于开源项目 [MyDouyin](https://github.com/margbug01/MyDouyin) 进行二次开发，拆出并专注于红果短剧独立桌面端与批量下载/合并体验，感谢原作者的开源工作。
+
 ## 开源协议
 
 本项目基于 [Apache License 2.0](LICENSE) 开源。

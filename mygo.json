@@ -1,0 +1,7 @@
+{
+  "name": "MyHongguo",
+  "identifier": "dev.local.myhongguo",
+  "version": "0.1.0",
+  "out": "build.noindex",
+  "icon": "icon.png"
+}
